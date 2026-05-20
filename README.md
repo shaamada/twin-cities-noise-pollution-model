@@ -28,3 +28,4 @@ Run the SQL files in `/sql` in order:
 2. `02_noise_function.sql`
 3. `03_analysis_queries.sql`
 4. `04_equity_analysis.sql`
+
